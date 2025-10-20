@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 5 - Patient DB Client</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Patient Database Management</h1>
+
+    <div class="card">
+      <h2>Insert Default Patients</h2>
+      <p>Click the button to insert 4 patient rows into the database.</p>
+      <button id="insert-defaults-btn">Insert 4 Patients</button>
+    </div>
+
+    <div class="card">
+      <h2>Custom SQL Query</h2>
+      <p>
+        Enter a <code>SELECT</code> or <code>INSERT</code> query below.
+      </p>
+      <textarea
+        id="sql-query-textarea"
+        rows="5"
+        placeholder="e.g., SELECT * FROM patient;"
+      ></textarea>
+      <button id="submit-query-btn">Submit Query</button>
+    </div>
+
+    <div class="card">
+      <h2>Server Response</h2>
+      <pre id="response-output">...</pre>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
